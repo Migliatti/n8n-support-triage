@@ -2,7 +2,7 @@
 
 An n8n workflow that receives an IT support request over a webhook, validates it, classifies the category, sets a priority and an SLA deadline, and answers with a ticket record and a first-response message. It uses no external services and no credentials, so it can be imported and tested in a few minutes.
 
-> Built with AI assistance. The logic is covered by a small test suite and reviewed by the author.
+> Code written by AI agents. The logic is covered by a small test suite.
 
 ## What it does
 
