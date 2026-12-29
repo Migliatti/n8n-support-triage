@@ -2,6 +2,8 @@
 
 An n8n workflow that receives an IT support request over a webhook, validates it, classifies the category, sets a priority and an SLA deadline, and answers with a ticket record and a first-response message. It uses no external services and no credentials, so it can be imported and tested in a few minutes.
 
+![The workflow in the n8n editor: webhook, validate and triage, then respond 201 or 400](docs/workflow.jpg)
+
 > Code written by AI agents. The logic is covered by a small test suite.
 
 ## What it does
@@ -70,6 +72,7 @@ The test loads `workflow.json`, runs the exact code of the Code node against `sa
 | `triage.js` | Source of the Code node |
 | `scripts/build-workflow.mjs` | Embeds `triage.js` into `workflow.json` |
 | `workflow.json` | The importable n8n workflow |
+| `docs/workflow.jpg` | Screenshot of the workflow in the n8n editor |
 | `samples/requests.json` | Example requests with expected results |
 | `tests/triage.test.mjs` | Tests |
 
